@@ -1,0 +1,56 @@
+Steps in Hierarchical Clustering
+
+Prepare the Data
+
+Collect your dataset (e.g., points with X, Y values).
+
+Store it in a table or DataFrame format.
+
+Choose a Distance Metric
+
+Decide how you will measure the “distance” between points (e.g., Euclidean distance, Manhattan distance).
+
+Distance determines how similar or different two data points are.
+
+Choose a Linkage Method
+
+Single linkage → distance between the closest points of two clusters.
+
+Complete linkage → distance between the farthest points of two clusters.
+
+Average linkage → average distance between all points in two clusters.
+
+Ward’s method → minimizes the variance within clusters (most common).
+
+Build the Clustering Tree (Dendrogram)
+
+Start with each data point as its own cluster.
+
+Merge the two closest clusters step by step.
+
+Continue merging until all points belong to one big cluster.
+
+This process forms a tree-like diagram called a dendrogram.
+
+Decide the Number of Clusters
+
+Look at the dendrogram.
+
+“Cut” the dendrogram at a certain height (distance threshold).
+
+The number of branches you get = number of clusters.
+
+Assign Cluster Labels
+
+Each data point gets assigned to a cluster based on the cut.
+
+Add a Cluster column to your dataset.
+
+Visualize the Clusters
+
+Plot the data points in 2D or higher dimensions.
+
+Use colors to represent different clusters.
+
+👉 In short:
+Data → Distance metric → Linkage method → Dendrogram → Choose clusters → Assign labels → Visualize.
